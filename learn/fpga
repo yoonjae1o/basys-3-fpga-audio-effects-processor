@@ -1,0 +1,17 @@
+1. digital audio basics
+- sample rate
+- bit depth
+- latency
+-buffers
+
+2. I2S protocol basics
+- word select
+- serial clock
+- data stream
+- left/right channel concept
+
+3. FPGA audio examples
+- synth
+- audio processor
+- dsp pipelines
+
