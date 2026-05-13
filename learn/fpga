@@ -10,6 +10,11 @@
 - data stream
 - left/right channel concept
 
+3-line serial bus is used consisting of a line for two time-multiplexed data
+channels, a word select line and a clock line.
+
+/*
+
 3. FPGA audio examples
 - synth
 - audio processor
